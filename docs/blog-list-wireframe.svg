@@ -1,0 +1,192 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800" font-family="Segoe UI, Inter, Arial, sans-serif">
+  <!-- Canvas -->
+  <rect x="0" y="0" width="1280" height="800" fill="#F8FAFC"/>
+
+  <!-- Header -->
+  <rect x="0" y="0" width="1280" height="68" fill="#FFFFFF"/>
+  <line x1="0" y1="68" x2="1280" y2="68" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <!-- Brand Logo -->
+  <rect x="48" y="16" width="166" height="36" rx="6" fill="#0F172A"/>
+  <text x="131" y="40" text-anchor="middle" font-size="16" font-weight="700" fill="#FFFFFF">TravelTales</text>
+
+  <!-- Navigation Links -->
+  <text x="480" y="40" font-size="14" font-weight="500" fill="#475569">Home</text>
+  <text x="562" y="40" font-size="14" font-weight="700" fill="#0F172A">Explore</text>
+  <line x1="562" y1="48" x2="613" y2="48" stroke="#0F172A" stroke-width="2.5"/>
+  <text x="654" y="40" font-size="14" font-weight="500" fill="#475569">Write Story</text>
+  <text x="768" y="40" font-size="14" font-weight="500" fill="#475569">My Stories</text>
+
+  <!-- Login Button -->
+  <rect x="1124" y="16" width="108" height="36" rx="6" fill="#FFFFFF" stroke="#334155" stroke-width="1.5"/>
+  <text x="1178" y="39" text-anchor="middle" font-size="14" font-weight="600" fill="#0F172A">Login</text>
+
+  <!-- Page Heading + Search Area -->
+  <text x="48" y="108" font-size="22" font-weight="700" fill="#0F172A">Explore Travel Stories</text>
+  <text x="1232" y="106" text-anchor="end" font-size="12" fill="#64748B">01 - Blog List  •  Desktop Wireframe (1280 × 800)</text>
+
+  <rect x="48" y="124" width="994" height="46" rx="6" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.5"/>
+  <text x="68" y="152" font-size="14" fill="#94A3B8">Search by destination or keyword (e.g., Kyoto, Ladakh, solo trip)...</text>
+  <rect x="1058" y="124" width="174" height="46" rx="6" fill="#334155"/>
+  <text x="1145" y="152" text-anchor="middle" font-size="14" font-weight="600" fill="#FFFFFF">Search</text>
+
+  <!-- Filter Area -->
+  <text x="48" y="210" font-size="13" font-weight="600" fill="#334155">Destination:</text>
+  <rect x="132" y="187" width="196" height="36" rx="6" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.2"/>
+  <text x="148" y="210" font-size="13" fill="#334155">All Destinations</text>
+  <text x="310" y="210" font-size="12" fill="#64748B">▾</text>
+
+  <text x="360" y="210" font-size="13" font-weight="600" fill="#334155">Category:</text>
+  <rect x="430" y="187" width="184" height="36" rx="6" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.2"/>
+  <text x="446" y="210" font-size="13" fill="#334155">All Categories</text>
+  <text x="596" y="210" font-size="12" fill="#64748B">▾</text>
+
+  <text x="646" y="210" font-size="13" font-weight="600" fill="#334155">Sort:</text>
+  <rect x="688" y="187" width="160" height="36" rx="6" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.2"/>
+  <text x="704" y="210" font-size="13" fill="#334155">Newest First</text>
+  <text x="830" y="210" font-size="12" fill="#64748B">▾</text>
+
+  <text x="1232" y="210" text-anchor="end" font-size="13" fill="#64748B">Showing 6 of 24 stories</text>
+
+  <!-- Row 1 Story Cards -->
+  <!-- Card 1 -->
+  <g transform="translate(48, 244)">
+    <rect width="372" height="214" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect width="372" height="92" rx="8" fill="#E2E8F0"/>
+    <rect y="80" width="372" height="12" fill="#E2E8F0"/>
+    <line x1="0" y1="0" x2="372" y2="92" stroke="#CBD5E1" stroke-width="1.2"/>
+    <line x1="372" y1="0" x2="0" y2="92" stroke="#CBD5E1" stroke-width="1.2"/>
+    <rect x="136" y="34" width="100" height="24" rx="4" fill="#F8FAFC" opacity="0.9"/>
+    <text x="186" y="50" text-anchor="middle" font-size="11" fill="#64748B">[ Cover Photo ]</text>
+    <text x="16" y="116" font-size="15" font-weight="700" fill="#0F172A">Three Quiet Days in Kyoto</text>
+    <rect x="16" y="126" width="58" height="20" rx="10" fill="#F1F5F9" stroke="#CBD5E1"/>
+    <text x="45" y="140" text-anchor="middle" font-size="11" font-weight="600" fill="#334155">Kyoto</text>
+    <rect x="82" y="126" width="48" height="20" rx="10" fill="#F1F5F9" stroke="#CBD5E1"/>
+    <text x="106" y="140" text-anchor="middle" font-size="11" fill="#475569">Solo</text>
+    <text x="16" y="164" font-size="12" fill="#64748B">Morning walks, wooden temples, and local tea spots...</text>
+    <text x="16" y="194" font-size="11" fill="#94A3B8">A. Sharma  •  28 Dec 2026</text>
+    <rect x="256" y="176" width="100" height="26" rx="5" fill="#FFFFFF" stroke="#334155" stroke-width="1.2"/>
+    <text x="306" y="193" text-anchor="middle" font-size="12" font-weight="600" fill="#0F172A">Read Story</text>
+  </g>
+
+  <!-- Card 2 -->
+  <g transform="translate(454, 244)">
+    <rect width="372" height="214" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect width="372" height="92" rx="8" fill="#E2E8F0"/>
+    <rect y="80" width="372" height="12" fill="#E2E8F0"/>
+    <line x1="0" y1="0" x2="372" y2="92" stroke="#CBD5E1" stroke-width="1.2"/>
+    <line x1="372" y1="0" x2="0" y2="92" stroke="#CBD5E1" stroke-width="1.2"/>
+    <rect x="136" y="34" width="100" height="24" rx="4" fill="#F8FAFC" opacity="0.9"/>
+    <text x="186" y="50" text-anchor="middle" font-size="11" fill="#64748B">[ Cover Photo ]</text>
+    <text x="16" y="116" font-size="15" font-weight="700" fill="#0F172A">High Passes of Leh-Ladakh</text>
+    <rect x="16" y="126" width="84" height="20" rx="10" fill="#F1F5F9" stroke="#CBD5E1"/>
+    <text x="58" y="140" text-anchor="middle" font-size="11" font-weight="600" fill="#334155">Leh-Ladakh</text>
+    <rect x="108" y="126" width="74" height="20" rx="10" fill="#F1F5F9" stroke="#CBD5E1"/>
+    <text x="145" y="140" text-anchor="middle" font-size="11" fill="#475569">Adventure</text>
+    <text x="16" y="164" font-size="12" fill="#64748B">A 7-day road trip checklist, fuel stops, and altitude...</text>
+    <text x="16" y="194" font-size="11" fill="#94A3B8">R. Nair  •  22 Dec 2026</text>
+    <rect x="256" y="176" width="100" height="26" rx="5" fill="#FFFFFF" stroke="#334155" stroke-width="1.2"/>
+    <text x="306" y="193" text-anchor="middle" font-size="12" font-weight="600" fill="#0F172A">Read Story</text>
+  </g>
+
+  <!-- Card 3 -->
+  <g transform="translate(860, 244)">
+    <rect width="372" height="214" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect width="372" height="92" rx="8" fill="#E2E8F0"/>
+    <rect y="80" width="372" height="12" fill="#E2E8F0"/>
+    <line x1="0" y1="0" x2="372" y2="92" stroke="#CBD5E1" stroke-width="1.2"/>
+    <line x1="372" y1="0" x2="0" y2="92" stroke="#CBD5E1" stroke-width="1.2"/>
+    <rect x="136" y="34" width="100" height="24" rx="4" fill="#F8FAFC" opacity="0.9"/>
+    <text x="186" y="50" text-anchor="middle" font-size="11" fill="#64748B">[ Cover Photo ]</text>
+    <text x="16" y="116" font-size="15" font-weight="700" fill="#0F172A">Budget Weekend in South Goa</text>
+    <rect x="16" y="126" width="46" height="20" rx="10" fill="#F1F5F9" stroke="#CBD5E1"/>
+    <text x="39" y="140" text-anchor="middle" font-size="11" font-weight="600" fill="#334155">Goa</text>
+    <rect x="70" y="126" width="60" height="20" rx="10" fill="#F1F5F9" stroke="#CBD5E1"/>
+    <text x="100" y="140" text-anchor="middle" font-size="11" fill="#475569">Budget</text>
+    <text x="16" y="164" font-size="12" fill="#64748B">Quiet beaches, local cafes, and scooter rental tips...</text>
+    <text x="16" y="194" font-size="11" fill="#94A3B8">M. Iyer  •  18 Dec 2026</text>
+    <rect x="256" y="176" width="100" height="26" rx="5" fill="#FFFFFF" stroke="#334155" stroke-width="1.2"/>
+    <text x="306" y="193" text-anchor="middle" font-size="12" font-weight="600" fill="#0F172A">Read Story</text>
+  </g>
+
+  <!-- Row 2 Story Cards -->
+  <!-- Card 4 -->
+  <g transform="translate(48, 480)">
+    <rect width="372" height="214" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect width="372" height="92" rx="8" fill="#E2E8F0"/>
+    <rect y="80" width="372" height="12" fill="#E2E8F0"/>
+    <line x1="0" y1="0" x2="372" y2="92" stroke="#CBD5E1" stroke-width="1.2"/>
+    <line x1="372" y1="0" x2="0" y2="92" stroke="#CBD5E1" stroke-width="1.2"/>
+    <rect x="136" y="34" width="100" height="24" rx="4" fill="#F8FAFC" opacity="0.9"/>
+    <text x="186" y="50" text-anchor="middle" font-size="11" fill="#64748B">[ Cover Photo ]</text>
+    <text x="16" y="116" font-size="15" font-weight="700" fill="#0F172A">Street Food Trail in Jaipur</text>
+    <rect x="16" y="126" width="58" height="20" rx="10" fill="#F1F5F9" stroke="#CBD5E1"/>
+    <text x="45" y="140" text-anchor="middle" font-size="11" font-weight="600" fill="#334155">Jaipur</text>
+    <rect x="82" y="126" width="48" height="20" rx="10" fill="#F1F5F9" stroke="#CBD5E1"/>
+    <text x="106" y="140" text-anchor="middle" font-size="11" fill="#475569">Food</text>
+    <text x="16" y="164" font-size="12" fill="#64748B">Where to find kachori, lassi, and late-night snacks...</text>
+    <text x="16" y="194" font-size="11" fill="#94A3B8">K. Rao  •  15 Dec 2026</text>
+    <rect x="256" y="176" width="100" height="26" rx="5" fill="#FFFFFF" stroke="#334155" stroke-width="1.2"/>
+    <text x="306" y="193" text-anchor="middle" font-size="12" font-weight="600" fill="#0F172A">Read Story</text>
+  </g>
+
+  <!-- Card 5 -->
+  <g transform="translate(454, 480)">
+    <rect width="372" height="214" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect width="372" height="92" rx="8" fill="#E2E8F0"/>
+    <rect y="80" width="372" height="12" fill="#E2E8F0"/>
+    <line x1="0" y1="0" x2="372" y2="92" stroke="#CBD5E1" stroke-width="1.2"/>
+    <line x1="372" y1="0" x2="0" y2="92" stroke="#CBD5E1" stroke-width="1.2"/>
+    <rect x="136" y="34" width="100" height="24" rx="4" fill="#F8FAFC" opacity="0.9"/>
+    <text x="186" y="50" text-anchor="middle" font-size="11" fill="#64748B">[ Cover Photo ]</text>
+    <text x="16" y="116" font-size="15" font-weight="700" fill="#0F172A">Old Quarters of Pondicherry</text>
+    <rect x="16" y="126" width="88" height="20" rx="10" fill="#F1F5F9" stroke="#CBD5E1"/>
+    <text x="60" y="140" text-anchor="middle" font-size="11" font-weight="600" fill="#334155">Pondicherry</text>
+    <rect x="112" y="126" width="66" height="20" rx="10" fill="#F1F5F9" stroke="#CBD5E1"/>
+    <text x="145" y="140" text-anchor="middle" font-size="11" fill="#475569">Heritage</text>
+    <text x="16" y="164" font-size="12" fill="#64748B">Cycling past French villas, bakeries, and quiet piers...</text>
+    <text x="16" y="194" font-size="11" fill="#94A3B8">S. Menon  •  10 Dec 2026</text>
+    <rect x="256" y="176" width="100" height="26" rx="5" fill="#FFFFFF" stroke="#334155" stroke-width="1.2"/>
+    <text x="306" y="193" text-anchor="middle" font-size="12" font-weight="600" fill="#0F172A">Read Story</text>
+  </g>
+
+  <!-- Card 6 -->
+  <g transform="translate(860, 480)">
+    <rect width="372" height="214" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect width="372" height="92" rx="8" fill="#E2E8F0"/>
+    <rect y="80" width="372" height="12" fill="#E2E8F0"/>
+    <line x1="0" y1="0" x2="372" y2="92" stroke="#CBD5E1" stroke-width="1.2"/>
+    <line x1="372" y1="0" x2="0" y2="92" stroke="#CBD5E1" stroke-width="1.2"/>
+    <rect x="136" y="34" width="100" height="24" rx="4" fill="#F8FAFC" opacity="0.9"/>
+    <text x="186" y="50" text-anchor="middle" font-size="11" fill="#64748B">[ Cover Photo ]</text>
+    <text x="16" y="116" font-size="15" font-weight="700" fill="#0F172A">Backwaters Guide: Alleppey</text>
+    <rect x="16" y="126" width="66" height="20" rx="10" fill="#F1F5F9" stroke="#CBD5E1"/>
+    <text x="49" y="140" text-anchor="middle" font-size="11" font-weight="600" fill="#334155">Alleppey</text>
+    <rect x="90" y="126" width="58" height="20" rx="10" fill="#F1F5F9" stroke="#CBD5E1"/>
+    <text x="119" y="140" text-anchor="middle" font-size="11" fill="#475569">Family</text>
+    <text x="16" y="164" font-size="12" fill="#64748B">Choosing a houseboat vs public ferry for a calm trip...</text>
+    <text x="16" y="194" font-size="11" fill="#94A3B8">P. Das  •  04 Dec 2026</text>
+    <rect x="256" y="176" width="100" height="26" rx="5" fill="#FFFFFF" stroke="#334155" stroke-width="1.2"/>
+    <text x="306" y="193" text-anchor="middle" font-size="12" font-weight="600" fill="#0F172A">Read Story</text>
+  </g>
+
+  <!-- Pagination -->
+  <g transform="translate(495, 710)">
+    <rect x="0" y="0" width="68" height="30" rx="5" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="34" y="20" text-anchor="middle" font-size="12" fill="#64748B">&lt; Prev</text>
+    <rect x="78" y="0" width="32" height="30" rx="5" fill="#334155"/>
+    <text x="94" y="20" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">1</text>
+    <rect x="118" y="0" width="32" height="30" rx="5" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="134" y="20" text-anchor="middle" font-size="12" fill="#334155">2</text>
+    <rect x="158" y="0" width="32" height="30" rx="5" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="174" y="20" text-anchor="middle" font-size="12" fill="#334155">3</text>
+    <rect x="198" y="0" width="68" height="30" rx="5" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="232" y="20" text-anchor="middle" font-size="12" fill="#334155">Next &gt;</text>
+  </g>
+
+  <!-- Footer -->
+  <rect x="0" y="754" width="1280" height="46" fill="#FFFFFF"/>
+  <line x1="0" y1="754" x2="1280" y2="754" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="48" y="782" font-size="12" fill="#64748B">About   •   Contact   •   Help</text>
+  <text x="1232" y="782" text-anchor="end" font-size="12" fill="#64748B">© 2026 TravelTales</text>
+</svg>

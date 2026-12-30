@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800" font-family="Segoe UI, Inter, Arial, sans-serif">
+  <!-- Canvas -->
+  <rect x="0" y="0" width="1280" height="800" fill="#F8FAFC"/>
+
+  <!-- Header -->
+  <rect x="0" y="0" width="1280" height="68" fill="#FFFFFF"/>
+  <line x1="0" y1="68" x2="1280" y2="68" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <rect x="48" y="16" width="166" height="36" rx="6" fill="#0F172A"/>
+  <text x="131" y="40" text-anchor="middle" font-size="16" font-weight="700" fill="#FFFFFF">TravelTales</text>
+
+  <text x="480" y="40" font-size="14" font-weight="500" fill="#475569">Home</text>
+  <text x="562" y="40" font-size="14" font-weight="700" fill="#0F172A">Explore</text>
+  <line x1="562" y1="48" x2="613" y2="48" stroke="#0F172A" stroke-width="2.5"/>
+  <text x="654" y="40" font-size="14" font-weight="500" fill="#475569">Write Story</text>
+  <text x="768" y="40" font-size="14" font-weight="500" fill="#475569">My Stories</text>
+
+  <rect x="1124" y="16" width="108" height="36" rx="6" fill="#FFFFFF" stroke="#334155" stroke-width="1.5"/>
+  <text x="1178" y="39" text-anchor="middle" font-size="14" font-weight="600" fill="#0F172A">Login</text>
+
+  <!-- Breadcrumb + Frame Label -->
+  <text x="48" y="96" font-size="13" font-weight="600" fill="#475569">← Back to Explore</text>
+  <text x="1232" y="96" text-anchor="end" font-size="12" fill="#64748B">02 - Story Detail  •  Desktop Wireframe (1280 × 800)</text>
+
+  <!-- Left Main Column (x=48, w=784) -->
+  <!-- Cover Image Placeholder -->
+  <rect x="48" y="112" width="784" height="256" rx="8" fill="#E2E8F0" stroke="#94A3B8" stroke-width="1.5"/>
+  <line x1="48" y1="112" x2="832" y2="368" stroke="#CBD5E1" stroke-width="1.5"/>
+  <line x1="832" y1="112" x2="48" y2="368" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="330" y="220" width="220" height="36" rx="6" fill="#F8FAFC" opacity="0.92"/>
+  <text x="440" y="243" text-anchor="middle" font-size="13" font-weight="600" fill="#475569">[ Large Cover Photo Placeholder ]</text>
+
+  <!-- Thumbnails Row -->
+  <g transform="translate(48, 384)">
+    <rect x="0" y="0" width="184" height="72" rx="6" fill="#E2E8F0" stroke="#94A3B8"/>
+    <line x1="0" y1="0" x2="184" y2="72" stroke="#CBD5E1"/>
+    <line x1="184" y1="0" x2="0" y2="72" stroke="#CBD5E1"/>
+    <text x="92" y="40" text-anchor="middle" font-size="11" fill="#475569">Photo 1</text>
+
+    <rect x="200" y="0" width="184" height="72" rx="6" fill="#E2E8F0" stroke="#94A3B8"/>
+    <line x1="200" y1="0" x2="384" y2="72" stroke="#CBD5E1"/>
+    <line x1="384" y1="0" x2="200" y2="72" stroke="#CBD5E1"/>
+    <text x="292" y="40" text-anchor="middle" font-size="11" fill="#475569">Photo 2</text>
+
+    <rect x="400" y="0" width="184" height="72" rx="6" fill="#E2E8F0" stroke="#94A3B8"/>
+    <line x1="400" y1="0" x2="584" y2="72" stroke="#CBD5E1"/>
+    <line x1="584" y1="0" x2="400" y2="72" stroke="#CBD5E1"/>
+    <text x="492" y="40" text-anchor="middle" font-size="11" fill="#475569">Photo 3</text>
+
+    <rect x="600" y="0" width="184" height="72" rx="6" fill="#E2E8F0" stroke="#94A3B8"/>
+    <line x1="600" y1="0" x2="784" y2="72" stroke="#CBD5E1"/>
+    <line x1="784" y1="0" x2="600" y2="72" stroke="#CBD5E1"/>
+    <text x="692" y="40" text-anchor="middle" font-size="11" fill="#475569">Photo 4</text>
+  </g>
+
+  <!-- Story Header & Body Card -->
+  <rect x="48" y="472" width="784" height="258" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="72" y="508" font-size="24" font-weight="700" fill="#0F172A">Three Quiet Days in Kyoto</text>
+
+  <rect x="72" y="520" width="66" height="22" rx="11" fill="#F1F5F9" stroke="#CBD5E1"/>
+  <text x="105" y="535" text-anchor="middle" font-size="11" font-weight="600" fill="#334155">Kyoto</text>
+  <rect x="148" y="520" width="84" height="22" rx="11" fill="#F1F5F9" stroke="#CBD5E1"/>
+  <text x="190" y="535" text-anchor="middle" font-size="11" fill="#475569">Solo Travel</text>
+  <text x="252" y="535" font-size="12" fill="#64748B">By A. Sharma   •   Published: 28 Dec 2026   •   5 min read</text>
+
+  <line x1="72" y1="556" x2="808" y2="556" stroke="#E2E8F0" stroke-width="1.2"/>
+
+  <!-- Wireframe Paragraph Lines -->
+  <text x="72" y="582" font-size="13" fill="#334155">Story Body (rendered safely as plain text — no raw HTML)</text>
+  <rect x="72" y="596" width="736" height="10" rx="5" fill="#CBD5E1"/>
+  <rect x="72" y="616" width="712" height="10" rx="5" fill="#CBD5E1"/>
+  <rect x="72" y="636" width="640" height="10" rx="5" fill="#CBD5E1"/>
+  <rect x="72" y="666" width="728" height="10" rx="5" fill="#E2E8F0"/>
+  <rect x="72" y="686" width="690" height="10" rx="5" fill="#E2E8F0"/>
+  <rect x="72" y="706" width="520" height="10" rx="5" fill="#E2E8F0"/>
+
+  <!-- Right Sidebar (x=864, w=368) -->
+  <!-- Actions Card -->
+  <rect x="864" y="112" width="368" height="196" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="888" y="144" font-size="15" font-weight="700" fill="#0F172A">Story Actions</text>
+  <rect x="888" y="160" width="152" height="38" rx="6" fill="#334155"/>
+  <text x="964" y="184" text-anchor="middle" font-size="13" font-weight="600" fill="#FFFFFF">Edit Story</text>
+  <rect x="1056" y="160" width="152" height="38" rx="6" fill="#FFFFFF" stroke="#475569" stroke-width="1.5"/>
+  <text x="1132" y="184" text-anchor="middle" font-size="13" font-weight="600" fill="#334155">Delete</text>
+  <text x="888" y="216" font-size="11" fill="#64748B">Visible only to the story author (ownership check).</text>
+
+  <line x1="888" y1="234" x2="1208" y2="234" stroke="#E2E8F0" stroke-width="1.2"/>
+  <rect x="888" y="248" width="320" height="38" rx="6" fill="#F8FAFC" stroke="#94A3B8" stroke-dasharray="5,4"/>
+  <text x="1048" y="272" text-anchor="middle" font-size="12" font-weight="600" fill="#64748B">Bookmark / Save (Optional – Stretch)</text>
+
+  <!-- Author Bio Card -->
+  <rect x="864" y="328" width="368" height="148" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="888" y="360" font-size="15" font-weight="700" fill="#0F172A">About the Author</text>
+  <circle cx="916" cy="402" r="24" fill="#E2E8F0" stroke="#94A3B8"/>
+  <text x="916" y="407" text-anchor="middle" font-size="13" font-weight="700" fill="#475569">AS</text>
+  <text x="954" y="396" font-size="14" font-weight="700" fill="#0F172A">A. Sharma</text>
+  <text x="954" y="416" font-size="12" fill="#64748B">Solo traveller &amp; journal writer</text>
+  <rect x="888" y="438" width="318" height="8" rx="4" fill="#E2E8F0"/>
+  <rect x="888" y="454" width="248" height="8" rx="4" fill="#E2E8F0"/>
+
+  <!-- Related Destination Stories -->
+  <rect x="864" y="496" width="368" height="234" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="888" y="528" font-size="15" font-weight="700" fill="#0F172A">More stories from Kyoto</text>
+
+  <g transform="translate(888, 546)">
+    <rect width="68" height="44" rx="4" fill="#E2E8F0" stroke="#CBD5E1"/>
+    <text x="82" y="18" font-size="13" font-weight="600" fill="#334155">Fushimi Inari at Sunrise</text>
+    <text x="82" y="36" font-size="11" fill="#94A3B8">By T. Kapoor • 4 min read</text>
+  </g>
+  <line x1="888" y1="604" x2="1208" y2="604" stroke="#F1F5F9"/>
+
+  <g transform="translate(888, 614)">
+    <rect width="68" height="44" rx="4" fill="#E2E8F0" stroke="#CBD5E1"/>
+    <text x="82" y="18" font-size="13" font-weight="600" fill="#334155">Vegan Ramen Near Nishiki</text>
+    <text x="82" y="36" font-size="11" fill="#94A3B8">By N. Verma • 3 min read</text>
+  </g>
+  <line x1="888" y1="670" x2="1208" y2="670" stroke="#F1F5F9"/>
+
+  <g transform="translate(888, 678)">
+    <rect width="68" height="38" rx="4" fill="#E2E8F0" stroke="#CBD5E1"/>
+    <text x="82" y="16" font-size="13" font-weight="600" fill="#334155">Day Trip Guide to Arashiyama</text>
+    <text x="82" y="33" font-size="11" fill="#94A3B8">By A. Sharma • 6 min read</text>
+  </g>
+
+  <!-- Footer -->
+  <rect x="0" y="754" width="1280" height="46" fill="#FFFFFF"/>
+  <line x1="0" y1="754" x2="1280" y2="754" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="48" y="782" font-size="12" fill="#64748B">About   •   Contact   •   Help</text>
+  <text x="1232" y="782" text-anchor="end" font-size="12" fill="#64748B">© 2026 TravelTales</text>
+</svg>
